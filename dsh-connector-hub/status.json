@@ -1,42 +1,29 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-09T07:18:36.513Z",
+  "generatedAt": "2026-12-09T09:09:08.102Z",
   "plugin": {
     "name": "dsh-connector-hub",
-    "version": "0.3.4",
+    "version": "0.4.0",
     "enginesDsh": ">=0.2.1-rc.5 <0.3.0",
-    "latestRecordedVersion": "0.3.4",
-    "releaseCount": 4
+    "latestRecordedVersion": "0.4.0",
+    "releaseCount": 5
   },
   "autonomy": {
     "status": "active",
     "runtimeBase": "hybrid-b",
-    "activeHorizon": "H1-autonomy-foundation",
-    "lastStableVersion": "0.3.4",
+    "activeHorizon": "H2-gateway-guardrails",
+    "lastStableVersion": "0.4.0",
     "consecutiveFailures": 0,
-    "decisionCount": 5,
-    "lessonCount": 4
+    "decisionCount": 6,
+    "lessonCount": 9
   },
-  "upstream": {
-    "probedAt": "2026-12-09T07:18:26.178Z",
-    "dshLatest": "0.2.2-rc.5",
-    "dshNext": "0.2.2-rc.5",
-    "mcpClientLatest": "2.5.0",
-    "alerts": []
-  },
+  "upstream": null,
   "catalog": {
     "revision": "2026-11-26.2",
     "count": 20,
-    "probedAt": "2026-12-09T07:18:35.058Z",
-    "vantage": "cloud",
-    "summary": {
-      "total": 20,
-      "healthy": 18,
-      "degraded": 1,
-      "down": 1,
-      "watchlistTotal": 2,
-      "watchlistReachable": 1
-    },
+    "probedAt": null,
+    "vantage": null,
+    "summary": null,
     "connectors": [
       {
         "id": "notion",
@@ -52,11 +39,7 @@
         "official": true,
         "authType": "oauth",
         "homepage": "https://www.notion.com",
-        "health": {
-          "status": "healthy",
-          "httpStatus": 401,
-          "latencyMs": 1126
-        }
+        "health": null
       },
       {
         "id": "xmind-cn",
@@ -72,11 +55,7 @@
         "official": true,
         "authType": "oauth",
         "homepage": "https://xmind.cn",
-        "health": {
-          "status": "healthy",
-          "httpStatus": 401,
-          "latencyMs": 5644
-        }
+        "health": null
       },
       {
         "id": "amap",
@@ -92,11 +71,7 @@
         "official": true,
         "authType": "api-key",
         "homepage": "https://lbs.amap.com",
-        "health": {
-          "status": "healthy",
-          "httpStatus": 200,
-          "latencyMs": 1300
-        }
+        "health": null
       },
       {
         "id": "baidu-map",
@@ -112,11 +87,7 @@
         "official": true,
         "authType": "api-key",
         "homepage": "https://lbsyun.baidu.com",
-        "health": {
-          "status": "healthy",
-          "httpStatus": 400,
-          "latencyMs": 2832
-        }
+        "health": null
       },
       {
         "id": "tencent-docs",
@@ -132,11 +103,7 @@
         "official": true,
         "authType": "api-key",
         "homepage": "https://docs.qq.com",
-        "health": {
-          "status": "healthy",
-          "httpStatus": 401,
-          "latencyMs": 1713
-        }
+        "health": null
       },
       {
         "id": "qcc",
@@ -152,11 +119,7 @@
         "official": true,
         "authType": "oauth",
         "homepage": "https://agent.qcc.com/",
-        "health": {
-          "status": "healthy",
-          "httpStatus": 401,
-          "latencyMs": 2285
-        }
+        "health": null
       },
       {
         "id": "github",
@@ -172,11 +135,7 @@
         "official": true,
         "authType": "oauth",
         "homepage": "https://github.com/",
-        "health": {
-          "status": "healthy",
-          "httpStatus": 401,
-          "latencyMs": 291
-        }
+        "health": null
       },
       {
         "id": "gitee",
@@ -192,11 +151,7 @@
         "official": true,
         "authType": "api-key",
         "homepage": "https://gitee.com/",
-        "health": {
-          "status": "healthy",
-          "httpStatus": 200,
-          "latencyMs": 2450
-        }
+        "health": null
       },
       {
         "id": "tencent-maps",
@@ -212,11 +167,7 @@
         "official": true,
         "authType": "api-key",
         "homepage": "https://lbs.qq.com/",
-        "health": {
-          "status": "healthy",
-          "httpStatus": 400,
-          "latencyMs": 1139
-        }
+        "health": null
       },
       {
         "id": "flight-master",
@@ -232,11 +183,7 @@
         "official": true,
         "authType": "api-key",
         "homepage": "https://dast.133.cn/mcp/",
-        "health": {
-          "status": "healthy",
-          "httpStatus": 200,
-          "latencyMs": 1064
-        }
+        "health": null
       },
       {
         "id": "didi",
@@ -252,11 +199,7 @@
         "official": true,
         "authType": "api-key",
         "homepage": "https://mcp.didichuxing.com/",
-        "health": {
-          "status": "healthy",
-          "httpStatus": 200,
-          "latencyMs": 2350
-        }
+        "health": null
       },
       {
         "id": "wind-stock",
@@ -272,11 +215,7 @@
         "official": true,
         "authType": "api-key",
         "homepage": "https://market.windalice.com/",
-        "health": {
-          "status": "healthy",
-          "httpStatus": 401,
-          "latencyMs": 4633
-        }
+        "health": null
       },
       {
         "id": "variflight",
@@ -292,11 +231,7 @@
         "official": true,
         "authType": "api-key",
         "homepage": "https://cmcp.variflight.com/",
-        "health": {
-          "status": "healthy",
-          "httpStatus": 401,
-          "latencyMs": 1458
-        }
+        "health": null
       },
       {
         "id": "tencent-meeting",
@@ -312,11 +247,7 @@
         "official": true,
         "authType": "api-key",
         "homepage": "https://meeting.tencent.com/",
-        "health": {
-          "status": "degraded",
-          "httpStatus": 500,
-          "latencyMs": 2357
-        }
+        "health": null
       },
       {
         "id": "wecom-messaging",
@@ -332,11 +263,7 @@
         "official": true,
         "authType": "api-key",
         "homepage": "https://work.weixin.qq.com/",
-        "health": {
-          "status": "healthy",
-          "httpStatus": 401,
-          "latencyMs": 638
-        }
+        "health": null
       },
       {
         "id": "kuaidi100",
@@ -352,11 +279,7 @@
         "official": true,
         "authType": "api-key",
         "homepage": "https://api.kuaidi100.com/document/mcp-summary",
-        "health": {
-          "status": "healthy",
-          "httpStatus": 200,
-          "latencyMs": 1138
-        }
+        "health": null
       },
       {
         "id": "ifind-mcp",
@@ -372,11 +295,7 @@
         "official": true,
         "authType": "api-key",
         "homepage": "https://mcp.51ifind.com/",
-        "health": {
-          "status": "healthy",
-          "httpStatus": 401,
-          "latencyMs": 2649
-        }
+        "health": null
       },
       {
         "id": "tencent-weiyun",
@@ -392,11 +311,7 @@
         "official": true,
         "authType": "api-key",
         "homepage": "https://www.weiyun.com/act/openclaw",
-        "health": {
-          "status": "healthy",
-          "httpStatus": 401,
-          "latencyMs": 1148
-        }
+        "health": null
       },
       {
         "id": "canva",
@@ -412,11 +327,7 @@
         "official": true,
         "authType": "oauth",
         "homepage": "https://www.canva.cn/help/mcp-usage-policy/",
-        "health": {
-          "status": "down",
-          "httpStatus": null,
-          "latencyMs": 1694
-        }
+        "health": null
       },
       {
         "id": "camscanner-mcp",
@@ -432,11 +343,7 @@
         "official": true,
         "authType": "oauth",
         "homepage": "https://www.camscanner.com/agent-docs/zh/platforms/for-agents/mcp/",
-        "health": {
-          "status": "healthy",
-          "httpStatus": 401,
-          "latencyMs": 712
-        }
+        "health": null
       }
     ]
   },
@@ -475,6 +382,13 @@
       "title": "Brain-Body autonomous engineering architecture with OIDC two-stage release",
       "status": "accepted",
       "summary": "Adopt Hybrid Mode (Scheme B) over a repository-native .autonomy/ protocol so cloud GitHub Actions owns 24x7 sensing, constitution gates, OIDC canary->latest releases, site sync, and rollback, while the Brain engine can switch to Cloud-Only (Scheme A) with zero protocol changes."
+    },
+    {
+      "id": "ADR-006",
+      "date": "2026-12-09",
+      "title": "Gateway-level read-only tool guardrails and per-connector tool permissions",
+      "status": "accepted",
+      "summary": "Enforce optional per-connector toolPolicy ({ readOnly, disabledTools }) inside the local loopback credential gateway in two fail-closed layers: filter tools/list responses (JSON and SSE) so blocked tools never reach DSH or model context, and hard-block disallowed tools/call requests (single and batch) before credential injection or upstream forwarding. Persist toolPolicy cleanly in connectors.json schemaVersion 1 (default allow-all for full backward compatibility), preserve it across key rotations, OAuth reauthorizations, and catalog updates, reconcile across processes, and expose a bilingual Tool Permissions modal in the Yours view."
     }
   ],
   "lessons": [
@@ -497,6 +411,31 @@
       "id": "LES-004",
       "area": "release",
       "summary": "npm OIDC Trusted Publishing with actions/setup-node must omit registry-url (or strip empty _authToken from .npmrc) and use npm >= 11.5.1 so ambient OIDC token exchange succeeds cleanly."
+    },
+    {
+      "id": "LES-005",
+      "area": "release",
+      "summary": "Fastly CDN caches registry.npmjs.org packuments for 60-120s right after publish; always poll with a cache-busting query parameter (?t=<ts>) and a >=3 minute window before running clean-room npm install verification."
+    },
+    {
+      "id": "LES-006",
+      "area": "github-app",
+      "summary": "GitHub App installation tokens do not return user-style permissions objects on GET /repos/{owner}/{repo}; verify cross-repo installation scope via GET /installation/repositories."
+    },
+    {
+      "id": "LES-007",
+      "area": "ci-and-concurrency",
+      "summary": "Running build.mjs concurrently inside parallel Vitest E2E files clobbers packages/connector-hub/lib/* while sibling tests install the package, and hardcoding registry.npmmirror.com stalls US CI runners. Build once in Vitest globalSetup, inherit npm_config_registry from the environment, sequence-guard UI refresh/probe updates so stale polls never overwrite post-OAuth state, and verify the keychain token has not rotated before marking reauth-required."
+    },
+    {
+      "id": "LES-008",
+      "area": "gateway-security",
+      "summary": "When enforcing JSON-RPC policies in the local gateway, never forward raw request bytes or rely on plain toLowerCase() / bracket lookups: re-serialize canonical JSON to defeat duplicate-key differentials, reject non-ASCII envelope keys and Unicode SimpleFold variants (e.g. U+017F) targeting Go encoding/json decoders, normalize SSE BOM and bare CR frames, reload connectors.json on disk changes for cross-process enforcement, and always guard connector map lookups with Object.hasOwn() to block prototype keys like constructor."
+    },
+    {
+      "id": "LES-009",
+      "area": "release",
+      "summary": "npm OIDC provenance publishes materialize asynchronously (~120-160s) and registry-meta's cache-busted ?t= full packument query bypasses Cloudflare CDN, whereas clean-room npm install reads the un-busted abbreviated corgi endpoint (Accept: application/vnd.npm.install-v1+json, max-age=300). Always give registry-meta >=6 min headroom, wait for the un-busted corgi install packument before npm install, and retry transient ETARGET/CDN propagation errors after wiping the isolated cache."
     }
   ]
 }

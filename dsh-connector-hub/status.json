@@ -1,0 +1,502 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-09T07:18:36.513Z",
+  "plugin": {
+    "name": "dsh-connector-hub",
+    "version": "0.3.4",
+    "enginesDsh": ">=0.2.1-rc.5 <0.3.0",
+    "latestRecordedVersion": "0.3.4",
+    "releaseCount": 4
+  },
+  "autonomy": {
+    "status": "active",
+    "runtimeBase": "hybrid-b",
+    "activeHorizon": "H1-autonomy-foundation",
+    "lastStableVersion": "0.3.4",
+    "consecutiveFailures": 0,
+    "decisionCount": 5,
+    "lessonCount": 4
+  },
+  "upstream": {
+    "probedAt": "2026-12-09T07:18:26.178Z",
+    "dshLatest": "0.2.2-rc.5",
+    "dshNext": "0.2.2-rc.5",
+    "mcpClientLatest": "2.5.0",
+    "alerts": []
+  },
+  "catalog": {
+    "revision": "2026-11-26.2",
+    "count": 20,
+    "probedAt": "2026-12-09T07:18:35.058Z",
+    "vantage": "cloud",
+    "summary": {
+      "total": 20,
+      "healthy": 18,
+      "degraded": 1,
+      "down": 1,
+      "watchlistTotal": 2,
+      "watchlistReachable": 1
+    },
+    "connectors": [
+      {
+        "id": "notion",
+        "name": {
+          "zh": "Notion",
+          "en": "Notion"
+        },
+        "description": {
+          "zh": "搜索和读取 Notion 工作区内容，并创建或更新页面。",
+          "en": "Search and read Notion workspace content, and create or update pages."
+        },
+        "publisher": "Notion",
+        "official": true,
+        "authType": "oauth",
+        "homepage": "https://www.notion.com",
+        "health": {
+          "status": "healthy",
+          "httpStatus": 401,
+          "latencyMs": 1126
+        }
+      },
+      {
+        "id": "xmind-cn",
+        "name": {
+          "zh": "Xmind（中国版）",
+          "en": "Xmind (China)"
+        },
+        "description": {
+          "zh": "读取和管理 Xmind 中国版账号中的思维导图。",
+          "en": "Read and manage mind maps in your Xmind China account."
+        },
+        "publisher": "Xmind",
+        "official": true,
+        "authType": "oauth",
+        "homepage": "https://xmind.cn",
+        "health": {
+          "status": "healthy",
+          "httpStatus": 401,
+          "latencyMs": 5644
+        }
+      },
+      {
+        "id": "amap",
+        "name": {
+          "zh": "高德地图",
+          "en": "Amap"
+        },
+        "description": {
+          "zh": "查询地点、路线、距离和天气等高德地图服务。",
+          "en": "Query places, routes, distances, weather, and other Amap services."
+        },
+        "publisher": "高德地图",
+        "official": true,
+        "authType": "api-key",
+        "homepage": "https://lbs.amap.com",
+        "health": {
+          "status": "healthy",
+          "httpStatus": 200,
+          "latencyMs": 1300
+        }
+      },
+      {
+        "id": "baidu-map",
+        "name": {
+          "zh": "百度地图",
+          "en": "Baidu Maps"
+        },
+        "description": {
+          "zh": "查询地点、地理编码、路线和行政区划等百度地图服务。",
+          "en": "Query places, geocoding, routes, administrative areas, and other Baidu Maps services."
+        },
+        "publisher": "百度地图",
+        "official": true,
+        "authType": "api-key",
+        "homepage": "https://lbsyun.baidu.com",
+        "health": {
+          "status": "healthy",
+          "httpStatus": 400,
+          "latencyMs": 2832
+        }
+      },
+      {
+        "id": "tencent-docs",
+        "name": {
+          "zh": "腾讯文档",
+          "en": "Tencent Docs"
+        },
+        "description": {
+          "zh": "通过腾讯文档 MCP 访问和处理你的文档内容。",
+          "en": "Access and work with your Tencent Docs content through MCP."
+        },
+        "publisher": "腾讯文档",
+        "official": true,
+        "authType": "api-key",
+        "homepage": "https://docs.qq.com",
+        "health": {
+          "status": "healthy",
+          "httpStatus": 401,
+          "latencyMs": 1713
+        }
+      },
+      {
+        "id": "qcc",
+        "name": {
+          "zh": "企查查",
+          "en": "Qichacha"
+        },
+        "description": {
+          "zh": "查询工商登记、股东与实际控制人、企业关联、经营风险、行政处罚和知识产权等数据。",
+          "en": "Look up company registration, shareholders and controllers, related businesses, operating risks, administrative penalties, and intellectual property."
+        },
+        "publisher": "企查查",
+        "official": true,
+        "authType": "oauth",
+        "homepage": "https://agent.qcc.com/",
+        "health": {
+          "status": "healthy",
+          "httpStatus": 401,
+          "latencyMs": 2285
+        }
+      },
+      {
+        "id": "github",
+        "name": {
+          "zh": "GitHub",
+          "en": "GitHub"
+        },
+        "description": {
+          "zh": "以只读方式搜索和查看代码仓库、文件、提交、版本发布、Issue 与 Pull Request。",
+          "en": "Search and view repositories, files, commits, releases, issues, and pull requests in read-only mode."
+        },
+        "publisher": "GitHub",
+        "official": true,
+        "authType": "oauth",
+        "homepage": "https://github.com/",
+        "health": {
+          "status": "healthy",
+          "httpStatus": 401,
+          "latencyMs": 291
+        }
+      },
+      {
+        "id": "gitee",
+        "name": {
+          "zh": "Gitee（码云）",
+          "en": "Gitee"
+        },
+        "description": {
+          "zh": "查询和管理 Gitee 仓库、代码文件、Issue、Pull Request 与评论，辅助代码协作。",
+          "en": "Access Gitee repositories and files, and manage issues, pull requests and comments for development collaboration."
+        },
+        "publisher": "Gitee",
+        "official": true,
+        "authType": "api-key",
+        "homepage": "https://gitee.com/",
+        "health": {
+          "status": "healthy",
+          "httpStatus": 200,
+          "latencyMs": 2450
+        }
+      },
+      {
+        "id": "tencent-maps",
+        "name": {
+          "zh": "腾讯地图（腾讯位置服务）",
+          "en": "Tencent Maps"
+        },
+        "description": {
+          "zh": "搜索地点、解析地址、规划驾车与公共交通等路线，查询距离和天气，帮助安排出行。",
+          "en": "Find places, geocode addresses, plan driving and public transport routes, and check distances and weather for travel planning."
+        },
+        "publisher": "腾讯位置服务",
+        "official": true,
+        "authType": "api-key",
+        "homepage": "https://lbs.qq.com/",
+        "health": {
+          "status": "healthy",
+          "httpStatus": 400,
+          "latencyMs": 1139
+        }
+      },
+      {
+        "id": "flight-master",
+        "name": {
+          "zh": "航班管家（航空数据）",
+          "en": "Flight Master Aviation Data"
+        },
+        "description": {
+          "zh": "查询航班动态、航线、机上舒适度、延误预测、机场天气、飞行轨迹及机场和航司运行统计。",
+          "en": "Check flight status, routes, onboard amenities, delay forecasts, airport weather, flight tracks and airport or airline operating statistics."
+        },
+        "publisher": "航班管家",
+        "official": true,
+        "authType": "api-key",
+        "homepage": "https://dast.133.cn/mcp/",
+        "health": {
+          "status": "healthy",
+          "httpStatus": 200,
+          "latencyMs": 1064
+        }
+      },
+      {
+        "id": "didi",
+        "name": {
+          "zh": "滴滴出行",
+          "en": "DiDi"
+        },
+        "description": {
+          "zh": "查询地点与路线、预估打车费用，并按账号开通权限处理叫车、订单跟踪和取消等出行需求。",
+          "en": "Look up places and routes, estimate ride fares, and handle ride booking, tracking and cancellation according to the account's enabled permissions."
+        },
+        "publisher": "滴滴出行",
+        "official": true,
+        "authType": "api-key",
+        "homepage": "https://mcp.didichuxing.com/",
+        "health": {
+          "status": "healthy",
+          "httpStatus": 200,
+          "latencyMs": 2350
+        }
+      },
+      {
+        "id": "wind-stock",
+        "name": {
+          "zh": "万得股票数据",
+          "en": "Wind Stock Data"
+        },
+        "description": {
+          "zh": "查询股票行情、公司基本面、估值和相关金融数据，辅助股票研究与分析。",
+          "en": "Retrieve stock prices, company fundamentals, valuations and related financial data for equity research and analysis."
+        },
+        "publisher": "万得",
+        "official": true,
+        "authType": "api-key",
+        "homepage": "https://market.windalice.com/",
+        "health": {
+          "status": "healthy",
+          "httpStatus": 401,
+          "latencyMs": 4633
+        }
+      },
+      {
+        "id": "variflight",
+        "name": {
+          "zh": "飞常准",
+          "en": "VariFlight"
+        },
+        "description": {
+          "zh": "查询航班动态、机场与航司信息，分析已授权的个人行程，并获取票价和出行规划信息。",
+          "en": "Check flight status, airport and airline information, analyze authorized personal trips, and access fare and travel-planning information."
+        },
+        "publisher": "飞常准",
+        "official": true,
+        "authType": "api-key",
+        "homepage": "https://cmcp.variflight.com/",
+        "health": {
+          "status": "healthy",
+          "httpStatus": 401,
+          "latencyMs": 1458
+        }
+      },
+      {
+        "id": "tencent-meeting",
+        "name": {
+          "zh": "腾讯会议",
+          "en": "Tencent Meeting"
+        },
+        "description": {
+          "zh": "预约、修改或取消会议，查询参会信息，检索有权访问的录制、转写和纪要。",
+          "en": "Schedule, update, or cancel meetings, check attendance, and retrieve authorized recordings, transcripts, and meeting notes."
+        },
+        "publisher": "腾讯会议",
+        "official": true,
+        "authType": "api-key",
+        "homepage": "https://meeting.tencent.com/",
+        "health": {
+          "status": "degraded",
+          "httpStatus": 500,
+          "latencyMs": 2357
+        }
+      },
+      {
+        "id": "wecom-messaging",
+        "name": {
+          "zh": "企业微信（消息）",
+          "en": "WeCom Messaging"
+        },
+        "description": {
+          "zh": "按机器人和用户授权查询群聊、消息及附件，列出机器人会话并发送消息。",
+          "en": "List group chats, messages, attachments, and bot sessions, and send messages within the bot’s and user’s permissions."
+        },
+        "publisher": "企业微信",
+        "official": true,
+        "authType": "api-key",
+        "homepage": "https://work.weixin.qq.com/",
+        "health": {
+          "status": "healthy",
+          "httpStatus": 401,
+          "latencyMs": 638
+        }
+      },
+      {
+        "id": "kuaidi100",
+        "name": {
+          "zh": "快递100",
+          "en": "Kuaidi100"
+        },
+        "description": {
+          "zh": "识别快递公司、查询物流轨迹，并预估运费和送达时效。",
+          "en": "Identify carriers, track shipments, and estimate shipping prices and delivery times."
+        },
+        "publisher": "快递100",
+        "official": true,
+        "authType": "api-key",
+        "homepage": "https://api.kuaidi100.com/document/mcp-summary",
+        "health": {
+          "status": "healthy",
+          "httpStatus": 200,
+          "latencyMs": 1138
+        }
+      },
+      {
+        "id": "ifind-mcp",
+        "name": {
+          "zh": "同花顺 iFinD",
+          "en": "iFinD Financial Data"
+        },
+        "description": {
+          "zh": "查询行情、财务、公告、宏观、市场统计和投研数据。",
+          "en": "Query market, financial, announcement, macroeconomic, market statistics and investment research data."
+        },
+        "publisher": "同花顺 iFinD",
+        "official": true,
+        "authType": "api-key",
+        "homepage": "https://mcp.51ifind.com/",
+        "health": {
+          "status": "healthy",
+          "httpStatus": 401,
+          "latencyMs": 2649
+        }
+      },
+      {
+        "id": "tencent-weiyun",
+        "name": {
+          "zh": "腾讯微云",
+          "en": "Tencent Weiyun"
+        },
+        "description": {
+          "zh": "查询微云目录、最近文件和分类文件列表，检索已有文件。",
+          "en": "List Weiyun directories, recent and categorized files, and search existing files."
+        },
+        "publisher": "腾讯微云",
+        "official": true,
+        "authType": "api-key",
+        "homepage": "https://www.weiyun.com/act/openclaw",
+        "health": {
+          "status": "healthy",
+          "httpStatus": 401,
+          "latencyMs": 1148
+        }
+      },
+      {
+        "id": "canva",
+        "name": {
+          "zh": "Canva 可画",
+          "en": "Canva China"
+        },
+        "description": {
+          "zh": "查询 Canva 可画已有设计、文件夹和素材；创建、编辑与导出能力未验收。",
+          "en": "Query existing Canva China designs, folders and assets; creation, editing and export are not verified."
+        },
+        "publisher": "Canva 可画",
+        "official": true,
+        "authType": "oauth",
+        "homepage": "https://www.canva.cn/help/mcp-usage-policy/",
+        "health": {
+          "status": "down",
+          "httpStatus": null,
+          "latencyMs": 1694
+        }
+      },
+      {
+        "id": "camscanner-mcp",
+        "name": {
+          "zh": "扫描全能王",
+          "en": "CamScanner"
+        },
+        "description": {
+          "zh": "查询扫描全能王云文档目录并搜索已有文档；OCR、格式转换、上传、下载与文件修改能力未验收。",
+          "en": "List and search existing CamScanner cloud documents; OCR, conversion, upload, download and file modification are not verified."
+        },
+        "publisher": "扫描全能王",
+        "official": true,
+        "authType": "oauth",
+        "homepage": "https://www.camscanner.com/agent-docs/zh/platforms/for-agents/mcp/",
+        "health": {
+          "status": "healthy",
+          "httpStatus": 401,
+          "latencyMs": 712
+        }
+      }
+    ]
+  },
+  "decisions": [
+    {
+      "id": "ADR-001",
+      "date": "2026-11-02",
+      "title": "Local loopback credential gateway + shared public OAuth clients",
+      "status": "accepted",
+      "summary": "Keep all tokens and API keys in the OS keychain and inject them through an authenticated 127.0.0.1 gateway so token refresh never remounts mcp-client and secrets never enter DSH configs or logs."
+    },
+    {
+      "id": "ADR-002",
+      "date": "2026-11-06",
+      "title": "Explicit user confirmation for catalog remote/auth updates",
+      "status": "accepted",
+      "summary": "Existing connections snapshot remote and auth config at connect time. Catalog drift never silently redirects credentials; users inspect field diffs and confirm before reconnecting."
+    },
+    {
+      "id": "ADR-003",
+      "date": "2026-11-25",
+      "title": "Optional read-only tool probe for endpoints that authenticate only on tool calls",
+      "status": "accepted",
+      "summary": "Support catalog-declared read-only remote.probe calls during validation so invalid credentials are rejected before persisting to keychain, with strict token redaction on error summaries."
+    },
+    {
+      "id": "ADR-004",
+      "date": "2026-12-01",
+      "title": "Configurable connector entry placement (Plugins tab vs native sidebar)",
+      "status": "accepted",
+      "summary": "Allow instant mutually-exclusive switching between Plugins tab and left sidebar via plugins.bundle.config, persisted across restarts."
+    },
+    {
+      "id": "ADR-005",
+      "date": "2026-12-09",
+      "title": "Brain-Body autonomous engineering architecture with OIDC two-stage release",
+      "status": "accepted",
+      "summary": "Adopt Hybrid Mode (Scheme B) over a repository-native .autonomy/ protocol so cloud GitHub Actions owns 24x7 sensing, constitution gates, OIDC canary->latest releases, site sync, and rollback, while the Brain engine can switch to Cloud-Only (Scheme A) with zero protocol changes."
+    }
+  ],
+  "lessons": [
+    {
+      "id": "LES-001",
+      "area": "oauth",
+      "summary": "Notion currently accepts random loopback ports via RFC 8252 matching; monitor OAuth metadata and health probes so we can switch portPolicy to fixed 43117 immediately if Notion tightens redirect matching."
+    },
+    {
+      "id": "LES-002",
+      "area": "auth-probe",
+      "summary": "Some MCP providers (e.g., Tencent Weiyun) accept initialize and tools/list even with invalid tokens and echo tokens inside tool errors. Always validate via read-only remote.probe where needed and redact echoed tokens."
+    },
+    {
+      "id": "LES-003",
+      "area": "oauth",
+      "summary": "Some OAuth providers require an explicit RFC 8707 resource parameter (e.g., QCC) or fail on second concurrent token refresh (Canva); add chaos/regression tests for multi-refresh rotation."
+    },
+    {
+      "id": "LES-004",
+      "area": "release",
+      "summary": "npm OIDC Trusted Publishing with actions/setup-node must omit registry-url (or strip empty _authToken from .npmrc) and use npm >= 11.5.1 so ambient OIDC token exchange succeeds cleanly."
+    }
+  ]
+}

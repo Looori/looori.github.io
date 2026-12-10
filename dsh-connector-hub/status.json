@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-10T03:21:50.072Z",
+  "generatedAt": "2026-12-10T06:32:46.515Z",
   "plugin": {
     "name": "dsh-connector-hub",
     "version": "0.4.0",
@@ -13,12 +13,74 @@
     "runtimeBase": "hybrid-b",
     "activeHorizon": "H2-gateway-guardrails",
     "lastStableVersion": "0.4.0",
+    "lastDiscoveryAt": "2026-12-09T07:10:00.000Z",
     "consecutiveFailures": 0,
-    "decisionCount": 6,
+    "decisionCount": 7,
     "lessonCount": 9
   },
+  "roadmap": {
+    "completedCount": 2,
+    "openCount": 8,
+    "horizons": [
+      {
+        "title": "Horizon 1 — Autonomous Operations",
+        "items": [
+          {
+            "done": true,
+            "text": "OIDC zero-secret canary → latest release train, automatic rollback, dual-vantage (cloud + CN local) daily health probes, upstream DSH drift sentinel, and live public cockpit (`ADR-005`)."
+          }
+        ]
+      },
+      {
+        "title": "Horizon 2 — High-Leverage Product Capabilities",
+        "items": [
+          {
+            "done": true,
+            "text": "Gateway-level read-only tool guardrails & per-connector tool allow/deny filters (`v0.4.0`, `ADR-006`)."
+          },
+          {
+            "done": false,
+            "text": "Per-session connector toggles (`agent/created` + `agent.ctx.tools.restrict()`)."
+          },
+          {
+            "done": false,
+            "text": "OAuth 2.0 Client Credentials flow for short-lived enterprise MCP tokens."
+          },
+          {
+            "done": false,
+            "text": "Cross-platform keychain & test matrix (macOS, Linux, Windows with 2.5 KiB credential chunking)."
+          },
+          {
+            "done": false,
+            "text": "Automatic startup reconnect with bounded backoff & actionable diagnostics (port conflict, refresh failure)."
+          },
+          {
+            "done": false,
+            "text": "Controlled Bring-Your-Own (BYO) remote MCP connector sandbox with explicit trust badges."
+          }
+        ]
+      },
+      {
+        "title": "Horizon 3 — Self-Growing Ecosystem",
+        "items": [
+          {
+            "done": false,
+            "text": "Tiered catalog (`preview` / `verified`) with automated community PR verification."
+          },
+          {
+            "done": false,
+            "text": "Expanding curated remote MCP catalog across productivity, engineering, data, design, and local services."
+          },
+          {
+            "done": false,
+            "text": "Dogfooding: autonomous maintenance agents using `dsh-connector-hub` themselves."
+          }
+        ]
+      }
+    ]
+  },
   "upstream": {
-    "probedAt": "2026-12-10T03:21:41.522Z",
+    "probedAt": "2026-12-10T06:32:33.463Z",
     "dshLatest": "0.2.2-rc.5",
     "dshNext": "0.2.2-rc.5",
     "mcpClientLatest": "2.5.0",
@@ -27,7 +89,7 @@
   "catalog": {
     "revision": "2026-11-26.2",
     "count": 20,
-    "probedAt": "2026-12-10T03:21:50.020Z",
+    "probedAt": "2026-12-10T06:32:46.464Z",
     "vantage": "cloud",
     "summary": {
       "total": 20,
@@ -55,7 +117,7 @@
         "health": {
           "status": "healthy",
           "httpStatus": 401,
-          "latencyMs": 885
+          "latencyMs": 2803
         }
       },
       {
@@ -75,7 +137,7 @@
         "health": {
           "status": "healthy",
           "httpStatus": 401,
-          "latencyMs": 3278
+          "latencyMs": 6689
         }
       },
       {
@@ -95,7 +157,7 @@
         "health": {
           "status": "healthy",
           "httpStatus": 200,
-          "latencyMs": 1118
+          "latencyMs": 1040
         }
       },
       {
@@ -115,7 +177,7 @@
         "health": {
           "status": "healthy",
           "httpStatus": 400,
-          "latencyMs": 1244
+          "latencyMs": 3093
         }
       },
       {
@@ -135,7 +197,7 @@
         "health": {
           "status": "healthy",
           "httpStatus": 401,
-          "latencyMs": 1464
+          "latencyMs": 2831
         }
       },
       {
@@ -155,7 +217,7 @@
         "health": {
           "status": "healthy",
           "httpStatus": 401,
-          "latencyMs": 2246
+          "latencyMs": 4003
         }
       },
       {
@@ -175,7 +237,7 @@
         "health": {
           "status": "healthy",
           "httpStatus": 401,
-          "latencyMs": 1330
+          "latencyMs": 1562
         }
       },
       {
@@ -195,7 +257,7 @@
         "health": {
           "status": "healthy",
           "httpStatus": 200,
-          "latencyMs": 1668
+          "latencyMs": 3987
         }
       },
       {
@@ -215,7 +277,7 @@
         "health": {
           "status": "healthy",
           "httpStatus": 400,
-          "latencyMs": 1278
+          "latencyMs": 1438
         }
       },
       {
@@ -235,7 +297,7 @@
         "health": {
           "status": "healthy",
           "httpStatus": 200,
-          "latencyMs": 1933
+          "latencyMs": 1174
         }
       },
       {
@@ -255,7 +317,7 @@
         "health": {
           "status": "healthy",
           "httpStatus": 200,
-          "latencyMs": 1236
+          "latencyMs": 1868
         }
       },
       {
@@ -275,7 +337,7 @@
         "health": {
           "status": "healthy",
           "httpStatus": 401,
-          "latencyMs": 2129
+          "latencyMs": 2160
         }
       },
       {
@@ -295,7 +357,7 @@
         "health": {
           "status": "healthy",
           "httpStatus": 401,
-          "latencyMs": 1288
+          "latencyMs": 1072
         }
       },
       {
@@ -315,7 +377,7 @@
         "health": {
           "status": "degraded",
           "httpStatus": 500,
-          "latencyMs": 2219
+          "latencyMs": 1730
         }
       },
       {
@@ -335,7 +397,7 @@
         "health": {
           "status": "healthy",
           "httpStatus": 401,
-          "latencyMs": 573
+          "latencyMs": 546
         }
       },
       {
@@ -355,7 +417,7 @@
         "health": {
           "status": "healthy",
           "httpStatus": 200,
-          "latencyMs": 928
+          "latencyMs": 958
         }
       },
       {
@@ -375,7 +437,7 @@
         "health": {
           "status": "healthy",
           "httpStatus": 401,
-          "latencyMs": 1335
+          "latencyMs": 4564
         }
       },
       {
@@ -395,7 +457,7 @@
         "health": {
           "status": "healthy",
           "httpStatus": 401,
-          "latencyMs": 976
+          "latencyMs": 1029
         }
       },
       {
@@ -415,7 +477,7 @@
         "health": {
           "status": "healthy",
           "httpStatus": 401,
-          "latencyMs": 2713
+          "latencyMs": 3610
         }
       },
       {
@@ -435,7 +497,7 @@
         "health": {
           "status": "healthy",
           "httpStatus": 401,
-          "latencyMs": 590
+          "latencyMs": 4611
         }
       }
     ]
@@ -482,6 +544,13 @@
       "title": "Gateway-level read-only tool guardrails and per-connector tool permissions",
       "status": "accepted",
       "summary": "Enforce optional per-connector toolPolicy ({ readOnly, disabledTools }) inside the local loopback credential gateway in two fail-closed layers: filter tools/list responses (JSON and SSE) so blocked tools never reach DSH or model context, and hard-block disallowed tools/call requests (single and batch) before credential injection or upstream forwarding. Persist toolPolicy cleanly in connectors.json schemaVersion 1 (default allow-all for full backward compatibility), preserve it across key rotations, OAuth reauthorizations, and catalog updates, reconcile across processes, and expose a bilingual Tool Permissions modal in the Yours view."
+    },
+    {
+      "id": "ADR-007",
+      "date": "2026-12-10",
+      "title": "Autonomous product discovery with independent Product Critic and constitutional identity invariants",
+      "status": "accepted",
+      "summary": "Grant the autonomous Brain authority to discover and add new product directions to .autonomy/intent.md via playbooks/product-discovery.md (triggered when open roadmap items fall below 2, every 14 days, or on major upstream DSH/MCP shifts). Guard against scope drift and vanity features by requiring multi-source sensing (upstream DSH source + external MCP trends + repo signals), an independent read-only Product Critic subagent verdict, machine-checked productIdentityInvariants in constitution.json, and live roadmap rendering in the public Autonomy Cockpit."
     }
   ],
   "lessons": [

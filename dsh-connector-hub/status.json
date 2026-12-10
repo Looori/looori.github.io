@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-09T09:09:08.102Z",
+  "generatedAt": "2026-12-10T03:21:50.072Z",
   "plugin": {
     "name": "dsh-connector-hub",
     "version": "0.4.0",
@@ -17,13 +17,26 @@
     "decisionCount": 6,
     "lessonCount": 9
   },
-  "upstream": null,
+  "upstream": {
+    "probedAt": "2026-12-10T03:21:41.522Z",
+    "dshLatest": "0.2.2-rc.5",
+    "dshNext": "0.2.2-rc.5",
+    "mcpClientLatest": "2.5.0",
+    "alerts": []
+  },
   "catalog": {
     "revision": "2026-11-26.2",
     "count": 20,
-    "probedAt": null,
-    "vantage": null,
-    "summary": null,
+    "probedAt": "2026-12-10T03:21:50.020Z",
+    "vantage": "cloud",
+    "summary": {
+      "total": 20,
+      "healthy": 19,
+      "degraded": 1,
+      "down": 0,
+      "watchlistTotal": 2,
+      "watchlistReachable": 2
+    },
     "connectors": [
       {
         "id": "notion",
@@ -39,7 +52,11 @@
         "official": true,
         "authType": "oauth",
         "homepage": "https://www.notion.com",
-        "health": null
+        "health": {
+          "status": "healthy",
+          "httpStatus": 401,
+          "latencyMs": 885
+        }
       },
       {
         "id": "xmind-cn",
@@ -55,7 +72,11 @@
         "official": true,
         "authType": "oauth",
         "homepage": "https://xmind.cn",
-        "health": null
+        "health": {
+          "status": "healthy",
+          "httpStatus": 401,
+          "latencyMs": 3278
+        }
       },
       {
         "id": "amap",
@@ -71,7 +92,11 @@
         "official": true,
         "authType": "api-key",
         "homepage": "https://lbs.amap.com",
-        "health": null
+        "health": {
+          "status": "healthy",
+          "httpStatus": 200,
+          "latencyMs": 1118
+        }
       },
       {
         "id": "baidu-map",
@@ -87,7 +112,11 @@
         "official": true,
         "authType": "api-key",
         "homepage": "https://lbsyun.baidu.com",
-        "health": null
+        "health": {
+          "status": "healthy",
+          "httpStatus": 400,
+          "latencyMs": 1244
+        }
       },
       {
         "id": "tencent-docs",
@@ -103,7 +132,11 @@
         "official": true,
         "authType": "api-key",
         "homepage": "https://docs.qq.com",
-        "health": null
+        "health": {
+          "status": "healthy",
+          "httpStatus": 401,
+          "latencyMs": 1464
+        }
       },
       {
         "id": "qcc",
@@ -119,7 +152,11 @@
         "official": true,
         "authType": "oauth",
         "homepage": "https://agent.qcc.com/",
-        "health": null
+        "health": {
+          "status": "healthy",
+          "httpStatus": 401,
+          "latencyMs": 2246
+        }
       },
       {
         "id": "github",
@@ -135,7 +172,11 @@
         "official": true,
         "authType": "oauth",
         "homepage": "https://github.com/",
-        "health": null
+        "health": {
+          "status": "healthy",
+          "httpStatus": 401,
+          "latencyMs": 1330
+        }
       },
       {
         "id": "gitee",
@@ -151,7 +192,11 @@
         "official": true,
         "authType": "api-key",
         "homepage": "https://gitee.com/",
-        "health": null
+        "health": {
+          "status": "healthy",
+          "httpStatus": 200,
+          "latencyMs": 1668
+        }
       },
       {
         "id": "tencent-maps",
@@ -167,7 +212,11 @@
         "official": true,
         "authType": "api-key",
         "homepage": "https://lbs.qq.com/",
-        "health": null
+        "health": {
+          "status": "healthy",
+          "httpStatus": 400,
+          "latencyMs": 1278
+        }
       },
       {
         "id": "flight-master",
@@ -183,7 +232,11 @@
         "official": true,
         "authType": "api-key",
         "homepage": "https://dast.133.cn/mcp/",
-        "health": null
+        "health": {
+          "status": "healthy",
+          "httpStatus": 200,
+          "latencyMs": 1933
+        }
       },
       {
         "id": "didi",
@@ -199,7 +252,11 @@
         "official": true,
         "authType": "api-key",
         "homepage": "https://mcp.didichuxing.com/",
-        "health": null
+        "health": {
+          "status": "healthy",
+          "httpStatus": 200,
+          "latencyMs": 1236
+        }
       },
       {
         "id": "wind-stock",
@@ -215,7 +272,11 @@
         "official": true,
         "authType": "api-key",
         "homepage": "https://market.windalice.com/",
-        "health": null
+        "health": {
+          "status": "healthy",
+          "httpStatus": 401,
+          "latencyMs": 2129
+        }
       },
       {
         "id": "variflight",
@@ -231,7 +292,11 @@
         "official": true,
         "authType": "api-key",
         "homepage": "https://cmcp.variflight.com/",
-        "health": null
+        "health": {
+          "status": "healthy",
+          "httpStatus": 401,
+          "latencyMs": 1288
+        }
       },
       {
         "id": "tencent-meeting",
@@ -247,7 +312,11 @@
         "official": true,
         "authType": "api-key",
         "homepage": "https://meeting.tencent.com/",
-        "health": null
+        "health": {
+          "status": "degraded",
+          "httpStatus": 500,
+          "latencyMs": 2219
+        }
       },
       {
         "id": "wecom-messaging",
@@ -263,7 +332,11 @@
         "official": true,
         "authType": "api-key",
         "homepage": "https://work.weixin.qq.com/",
-        "health": null
+        "health": {
+          "status": "healthy",
+          "httpStatus": 401,
+          "latencyMs": 573
+        }
       },
       {
         "id": "kuaidi100",
@@ -279,7 +352,11 @@
         "official": true,
         "authType": "api-key",
         "homepage": "https://api.kuaidi100.com/document/mcp-summary",
-        "health": null
+        "health": {
+          "status": "healthy",
+          "httpStatus": 200,
+          "latencyMs": 928
+        }
       },
       {
         "id": "ifind-mcp",
@@ -295,7 +372,11 @@
         "official": true,
         "authType": "api-key",
         "homepage": "https://mcp.51ifind.com/",
-        "health": null
+        "health": {
+          "status": "healthy",
+          "httpStatus": 401,
+          "latencyMs": 1335
+        }
       },
       {
         "id": "tencent-weiyun",
@@ -311,7 +392,11 @@
         "official": true,
         "authType": "api-key",
         "homepage": "https://www.weiyun.com/act/openclaw",
-        "health": null
+        "health": {
+          "status": "healthy",
+          "httpStatus": 401,
+          "latencyMs": 976
+        }
       },
       {
         "id": "canva",
@@ -327,7 +412,11 @@
         "official": true,
         "authType": "oauth",
         "homepage": "https://www.canva.cn/help/mcp-usage-policy/",
-        "health": null
+        "health": {
+          "status": "healthy",
+          "httpStatus": 401,
+          "latencyMs": 2713
+        }
       },
       {
         "id": "camscanner-mcp",
@@ -343,7 +432,11 @@
         "official": true,
         "authType": "oauth",
         "homepage": "https://www.camscanner.com/agent-docs/zh/platforms/for-agents/mcp/",
-        "health": null
+        "health": {
+          "status": "healthy",
+          "httpStatus": 401,
+          "latencyMs": 590
+        }
       }
     ]
   },

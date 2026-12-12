@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-12T12:21:48.359Z",
+  "generatedAt": "2026-12-12T21:59:02.282Z",
   "plugin": {
     "name": "dsh-connector-hub",
-    "version": "0.5.0",
-    "enginesDsh": ">=0.2.1-rc.5 <0.3.0",
+    "version": "0.5.1",
+    "enginesDsh": ">=0.2.1-rc.5 <0.4.0",
     "latestRecordedVersion": "0.5.0",
     "releaseCount": 6
   },
@@ -13,14 +13,14 @@
     "runtimeBase": "hybrid-b",
     "activeHorizon": "H2-gateway-guardrails",
     "lastStableVersion": "0.5.0",
-    "lastDiscoveryAt": "2026-12-09T07:10:00.000Z",
+    "lastDiscoveryAt": "2026-12-12T21:41:00.000Z",
     "consecutiveFailures": 0,
-    "decisionCount": 8,
-    "lessonCount": 10
+    "decisionCount": 9,
+    "lessonCount": 11
   },
   "roadmap": {
     "completedCount": 3,
-    "openCount": 7,
+    "openCount": 8,
     "horizons": [
       {
         "title": "Horizon 1 — Autonomous Operations",
@@ -41,6 +41,10 @@
           {
             "done": true,
             "text": "Per-session connector toggles (`agent/created` + `agent.ctx.tools.restrict()`, `v0.5.0`, `ADR-008`)."
+          },
+          {
+            "done": false,
+            "text": "Per-connector on-demand tool loading (`toolLoading: 'eager' | 'on-demand'`) on DSH `>=0.3.0` with graceful `0.2.x` fallback, preserving gateway `toolPolicy` filtering, accurate gateway-vs-runtime tool counts, and `SessionConnectorEnforcer` `load_tools` / PTC session denial (`ADR-009`)."
           },
           {
             "done": false,
@@ -80,18 +84,16 @@
     ]
   },
   "upstream": {
-    "probedAt": "2026-12-12T12:21:36.973Z",
+    "probedAt": "2026-12-12T21:58:53.872Z",
     "dshLatest": "0.2.2-rc.5",
     "dshNext": "0.3.0-rc.1",
     "mcpClientLatest": "2.5.0",
-    "alerts": [
-      "Upstream @deepseek-ai/dsh@next (0.3.0-rc.1) exceeds declared engines.dsh (>=0.2.1-rc.5 <0.3.0)"
-    ]
+    "alerts": []
   },
   "catalog": {
     "revision": "2026-11-26.2",
     "count": 20,
-    "probedAt": "2026-12-12T12:21:48.298Z",
+    "probedAt": "2026-12-12T21:59:02.224Z",
     "vantage": "cloud",
     "summary": {
       "total": 20,
@@ -119,7 +121,7 @@
         "health": {
           "status": "healthy",
           "httpStatus": 401,
-          "latencyMs": 1612
+          "latencyMs": 2276
         }
       },
       {
@@ -139,7 +141,7 @@
         "health": {
           "status": "healthy",
           "httpStatus": 401,
-          "latencyMs": 8729
+          "latencyMs": 3064
         }
       },
       {
@@ -159,7 +161,7 @@
         "health": {
           "status": "healthy",
           "httpStatus": 200,
-          "latencyMs": 1149
+          "latencyMs": 1151
         }
       },
       {
@@ -179,7 +181,7 @@
         "health": {
           "status": "healthy",
           "httpStatus": 400,
-          "latencyMs": 2810
+          "latencyMs": 2769
         }
       },
       {
@@ -199,7 +201,7 @@
         "health": {
           "status": "healthy",
           "httpStatus": 401,
-          "latencyMs": 1690
+          "latencyMs": 2837
         }
       },
       {
@@ -219,7 +221,7 @@
         "health": {
           "status": "healthy",
           "httpStatus": 401,
-          "latencyMs": 2665
+          "latencyMs": 2327
         }
       },
       {
@@ -239,7 +241,7 @@
         "health": {
           "status": "healthy",
           "httpStatus": 401,
-          "latencyMs": 2279
+          "latencyMs": 1101
         }
       },
       {
@@ -259,7 +261,7 @@
         "health": {
           "status": "healthy",
           "httpStatus": 200,
-          "latencyMs": 3465
+          "latencyMs": 1282
         }
       },
       {
@@ -279,7 +281,7 @@
         "health": {
           "status": "healthy",
           "httpStatus": 400,
-          "latencyMs": 1411
+          "latencyMs": 1151
         }
       },
       {
@@ -299,7 +301,7 @@
         "health": {
           "status": "healthy",
           "httpStatus": 200,
-          "latencyMs": 1224
+          "latencyMs": 1659
         }
       },
       {
@@ -319,7 +321,7 @@
         "health": {
           "status": "healthy",
           "httpStatus": 200,
-          "latencyMs": 2263
+          "latencyMs": 1263
         }
       },
       {
@@ -339,7 +341,7 @@
         "health": {
           "status": "healthy",
           "httpStatus": 401,
-          "latencyMs": 3366
+          "latencyMs": 1102
         }
       },
       {
@@ -359,7 +361,7 @@
         "health": {
           "status": "healthy",
           "httpStatus": 401,
-          "latencyMs": 870
+          "latencyMs": 858
         }
       },
       {
@@ -379,7 +381,7 @@
         "health": {
           "status": "degraded",
           "httpStatus": 500,
-          "latencyMs": 2572
+          "latencyMs": 1168
         }
       },
       {
@@ -399,7 +401,7 @@
         "health": {
           "status": "healthy",
           "httpStatus": 401,
-          "latencyMs": 937
+          "latencyMs": 563
         }
       },
       {
@@ -419,7 +421,7 @@
         "health": {
           "status": "healthy",
           "httpStatus": 200,
-          "latencyMs": 1134
+          "latencyMs": 896
         }
       },
       {
@@ -439,7 +441,7 @@
         "health": {
           "status": "healthy",
           "httpStatus": 401,
-          "latencyMs": 2549
+          "latencyMs": 1243
         }
       },
       {
@@ -459,7 +461,7 @@
         "health": {
           "status": "healthy",
           "httpStatus": 401,
-          "latencyMs": 2838
+          "latencyMs": 804
         }
       },
       {
@@ -479,7 +481,7 @@
         "health": {
           "status": "healthy",
           "httpStatus": 401,
-          "latencyMs": 2998
+          "latencyMs": 2556
         }
       },
       {
@@ -499,7 +501,7 @@
         "health": {
           "status": "healthy",
           "httpStatus": 401,
-          "latencyMs": 2038
+          "latencyMs": 461
         }
       }
     ]
@@ -560,6 +562,13 @@
       "title": "Per-session connector toggles via agent/created, tools.restrict(), and fail-closed tools.guard()",
       "status": "accepted",
       "summary": "Problem: globally enabled connectors inject all MCP tools into every DSH session, bloating context and risking cross-context tool invocation. Decision: persist per-session disabled connector IDs atomically with cross-process advisory file locking and bounded retention (MAX_SESSION_POLICIES=1000) in $DSH_HOME/connector-hub/session-policies.json (preserving connectors.json schemaVersion 1 for full backward compatibility), enforce toggles per live Agent via both atomic-swap agent.ctx.tools.restrict({ deny }) (supporting both 0.2.1/0.2.2 schemas() and 0.2.3+ getAll()/PTC roots) and monotonic agent.ctx.tools.guard() (with synchronous stat-fingerprint cross-process refresh, fs.watch directory reconciliation, and fallback polling), dynamically inherit parent restrictions for subagents (hydrating cold ancestors via sessionPersistence.stat()), seed startup forks that carry header.parentSession (0.2.1-rc.5 forks and side conversations; ordinary forks on >=0.2.2-rc.5 omit parentSession upstream), expose owner-only POST /api/connector-hub/session-connectors and set-session-connector routes, and contribute a race-guarded session-scoped toggle control in conversation.input.left. Security impact: strictly tightens tool visibility/execution per session without altering credential storage or gateway forwarding; session IDs and connector IDs are strictly validated with Object.hasOwn lookups. Verification plan: unit tests across 0.2.1-rc.5 ToolRuntime and 0.2.3+ getAll()/PTC mocks (guard enforcement, cross-process sync, subagent inheritance, cold lineage lookup, atomic restrict error preservation, file lock concurrency), race-guarded React UI tests, full DSH Playwright E2E across two sessions and Host restart, plus independent Red-Team audit."
+    },
+    {
+      "id": "ADR-009",
+      "date": "2026-12-13",
+      "title": "Strategy refresh for DSH 0.3.x inflection point: adopt per-connector on-demand tool loading (Product Critic approved)",
+      "status": "accepted",
+      "summary": "Triggered by upstream @deepseek-ai/dsh@0.3.0-rc.1 (experimental dsh-client-ui-connectors, dsh-mcp-client toolLoading='on-demand' / McpToolLoader, dsh-mcp-resources, strict engines.dsh preflight in dsh-app-boot) and MCP 2026-07-28 / @modelcontextprotocol/client@2.5.0 trends. Evaluated 3 proposals with independent read-only Product Critic (conversation 1afff554): (A) per-connector on-demand tool loading, (B) Wave 2 catalog expansion (Linear, Sentry, Figma, Cloudflare, Feishu), (C) local gateway telemetry timeline. Product Critic vetoed B (duplicates existing H3 items, Figma requires forbidden DCR rather than CIMD, Feishu wraps local CLI, Linear collides with dsh-linear, premature before tiered catalog) and C (duplicates H2 actionable diagnostics while adding disproportionate Tier 2 secret-exposure surface). Approved tightened Proposal A (PRODUCT_CRITIC_VERDICT: APPROVE [A]): expose per-connector toolLoading ('eager' | 'on-demand') on DSH >=0.3.0 with graceful 0.2.x fallback, strip context-budget-allocator bloat, preserve gateway toolPolicy filtering, surface accurate gateway-vs-runtime tool counts, and include publicToolName(id, 'load_tools') in SessionConnectorEnforcer.knownToolNames() for PTC roots — gated behind P1 DSH 0.3.0 compatibility."
     }
   ],
   "lessons": [
@@ -612,6 +621,11 @@
       "id": "LES-010",
       "area": "dsh-compatibility",
       "summary": "Across DSH 0.2.1-rc.5..0.2.3-alpha.3, ToolsService replaced schemas() with getAll() and PTC roots omit binding names from getAll(), while ordinary forks >=0.2.2-rc.5 omit parentSession. Keep dual schemas()/getAll() adapters, acquire new restrict() handles before disposing old ones, guard cross-process JSON stores with advisory file locks + synchronous stat-fingerprint checks in tools.guard(), hydrate cold ancestors via sessionPersistence.stat(), and verify directory-picker-browse overlays on macOS Playwright E2E."
+    },
+    {
+      "id": "LES-011",
+      "area": "dsh-compatibility",
+      "summary": "DSH 0.3.0-rc.1 enforces engines.dsh strictly in dsh-app-boot/dsh-plugin-manager and moved browse/native directoryFlow slot registration into dsh-host-directory-picker-auto/client, breaking E2E overrides that disabled directory-picker. Select browse mode via SSH_CONNECTION without disabling directory-picker, keep historical market/releases.json engine ranges immutable per published version (validate only matching manifest.version in market/build.mjs), and retry transient npm matrix installs on CI."
     }
   ]
 }

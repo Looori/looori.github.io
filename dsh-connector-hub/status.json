@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-15T22:31:41.191Z",
+  "generatedAt": "2026-12-15T22:38:55.060Z",
   "plugin": {
     "name": "dsh-connector-hub",
     "version": "0.6.0",
@@ -16,7 +16,7 @@
     "lastDiscoveryAt": "2026-12-12T21:41:00.000Z",
     "consecutiveFailures": 0,
     "decisionCount": 10,
-    "lessonCount": 13
+    "lessonCount": 14
   },
   "roadmap": {
     "completedCount": 4,
@@ -84,7 +84,7 @@
     ]
   },
   "upstream": {
-    "probedAt": "2026-12-15T22:31:33.935Z",
+    "probedAt": "2026-12-15T22:38:45.841Z",
     "dshLatest": "0.3.0-rc.2",
     "dshNext": "0.3.0-rc.2",
     "mcpClientLatest": "2.5.0",
@@ -93,7 +93,7 @@
   "catalog": {
     "revision": "2026-11-26.2",
     "count": 20,
-    "probedAt": "2026-12-15T22:31:41.148Z",
+    "probedAt": "2026-12-15T22:38:55.009Z",
     "vantage": "cloud",
     "summary": {
       "total": 20,
@@ -121,7 +121,7 @@
         "health": {
           "status": "healthy",
           "httpStatus": 401,
-          "latencyMs": 826
+          "latencyMs": 1614
         }
       },
       {
@@ -141,7 +141,7 @@
         "health": {
           "status": "healthy",
           "httpStatus": 401,
-          "latencyMs": 1803
+          "latencyMs": 5705
         }
       },
       {
@@ -161,7 +161,7 @@
         "health": {
           "status": "healthy",
           "httpStatus": 200,
-          "latencyMs": 979
+          "latencyMs": 1068
         }
       },
       {
@@ -181,7 +181,7 @@
         "health": {
           "status": "healthy",
           "httpStatus": 400,
-          "latencyMs": 1492
+          "latencyMs": 1767
         }
       },
       {
@@ -201,7 +201,7 @@
         "health": {
           "status": "healthy",
           "httpStatus": 401,
-          "latencyMs": 1058
+          "latencyMs": 1748
         }
       },
       {
@@ -221,7 +221,7 @@
         "health": {
           "status": "healthy",
           "httpStatus": 401,
-          "latencyMs": 1664
+          "latencyMs": 2406
         }
       },
       {
@@ -241,7 +241,7 @@
         "health": {
           "status": "healthy",
           "httpStatus": 401,
-          "latencyMs": 782
+          "latencyMs": 825
         }
       },
       {
@@ -261,7 +261,7 @@
         "health": {
           "status": "healthy",
           "httpStatus": 200,
-          "latencyMs": 1190
+          "latencyMs": 1853
         }
       },
       {
@@ -281,7 +281,7 @@
         "health": {
           "status": "healthy",
           "httpStatus": 400,
-          "latencyMs": 918
+          "latencyMs": 1103
         }
       },
       {
@@ -301,7 +301,7 @@
         "health": {
           "status": "healthy",
           "httpStatus": 200,
-          "latencyMs": 1413
+          "latencyMs": 1423
         }
       },
       {
@@ -321,7 +321,7 @@
         "health": {
           "status": "healthy",
           "httpStatus": 200,
-          "latencyMs": 1136
+          "latencyMs": 1023
         }
       },
       {
@@ -341,7 +341,7 @@
         "health": {
           "status": "healthy",
           "httpStatus": 401,
-          "latencyMs": 1080
+          "latencyMs": 1676
         }
       },
       {
@@ -361,7 +361,7 @@
         "health": {
           "status": "healthy",
           "httpStatus": 401,
-          "latencyMs": 956
+          "latencyMs": 980
         }
       },
       {
@@ -381,7 +381,7 @@
         "health": {
           "status": "degraded",
           "httpStatus": 500,
-          "latencyMs": 1018
+          "latencyMs": 1333
         }
       },
       {
@@ -401,7 +401,7 @@
         "health": {
           "status": "healthy",
           "httpStatus": 401,
-          "latencyMs": 548
+          "latencyMs": 935
         }
       },
       {
@@ -421,7 +421,7 @@
         "health": {
           "status": "healthy",
           "httpStatus": 200,
-          "latencyMs": 903
+          "latencyMs": 1050
         }
       },
       {
@@ -441,7 +441,7 @@
         "health": {
           "status": "healthy",
           "httpStatus": 401,
-          "latencyMs": 1125
+          "latencyMs": 1588
         }
       },
       {
@@ -461,7 +461,7 @@
         "health": {
           "status": "healthy",
           "httpStatus": 401,
-          "latencyMs": 993
+          "latencyMs": 1039
         }
       },
       {
@@ -481,7 +481,7 @@
         "health": {
           "status": "healthy",
           "httpStatus": 401,
-          "latencyMs": 2948
+          "latencyMs": 3277
         }
       },
       {
@@ -501,7 +501,7 @@
         "health": {
           "status": "healthy",
           "httpStatus": 401,
-          "latencyMs": 563
+          "latencyMs": 791
         }
       }
     ]
@@ -643,6 +643,11 @@
       "id": "LES-013",
       "area": "ci-and-release-infra",
       "summary": "GitHub Actions macos-latest runner pools frequently saturate and forcibly cancel queued jobs after ~15 minutes before Step 1 starts (observed in Autonomy Sentinel #49594784524 and concurrent CI + Release runs on 35bee00). Because dsh-connector-hub ships platform-independent ESM/browser bundles and all automated E2E suites use keyring-register.mjs plus Playwright Chromium fallback, run CI DSH Matrix, OIDC Release Train, and Daily DSH next Regression Smoke on ubuntu-latest with playwright install --with-deps chromium, keeping macOS verification in the local pre-release test matrix."
+    },
+    {
+      "id": "LES-014",
+      "area": "release",
+      "summary": "Stage A canary clean-room verification warms Cloudflare's abbreviated corgi endpoint (cache-control: public, max-age=300) for ~300s right before Stage B publishes latest; if npm install hits a stale edge POP for >90s, runNpmInstallWithRetry exhausted before Cloudflare's 300s TTL expired, and npm dist-tag add under set -e aborted rollback before entering cooldown/opening an incident issue because npm OIDC requires opt-in dist-tag permission + npm >= 11.21. Expand runNpmInstallWithRetry's default retry budget to 18x20s (>300s TTL), guard npm dist-tag add with set +e so cooldown/incident reporting always execute, and support idempotent Stage B verification & GitHub Release creation when npm@latest already hosts the bit-identical tarball."
     }
   ]
 }

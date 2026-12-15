@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-15T22:13:24.022Z",
+  "generatedAt": "2026-12-15T22:20:34.632Z",
   "plugin": {
     "name": "dsh-connector-hub",
     "version": "0.6.0",
@@ -16,7 +16,7 @@
     "lastDiscoveryAt": "2026-12-12T21:41:00.000Z",
     "consecutiveFailures": 0,
     "decisionCount": 10,
-    "lessonCount": 12
+    "lessonCount": 13
   },
   "roadmap": {
     "completedCount": 4,
@@ -84,7 +84,7 @@
     ]
   },
   "upstream": {
-    "probedAt": "2026-12-15T22:13:13.529Z",
+    "probedAt": "2026-12-15T22:20:24.670Z",
     "dshLatest": "0.3.0-rc.2",
     "dshNext": "0.3.0-rc.2",
     "mcpClientLatest": "2.5.0",
@@ -93,7 +93,7 @@
   "catalog": {
     "revision": "2026-11-26.2",
     "count": 20,
-    "probedAt": "2026-12-15T22:13:23.972Z",
+    "probedAt": "2026-12-15T22:20:34.571Z",
     "vantage": "cloud",
     "summary": {
       "total": 20,
@@ -121,7 +121,7 @@
         "health": {
           "status": "healthy",
           "httpStatus": 401,
-          "latencyMs": 1288
+          "latencyMs": 1526
         }
       },
       {
@@ -141,7 +141,7 @@
         "health": {
           "status": "healthy",
           "httpStatus": 401,
-          "latencyMs": 3078
+          "latencyMs": 6568
         }
       },
       {
@@ -161,7 +161,7 @@
         "health": {
           "status": "healthy",
           "httpStatus": 200,
-          "latencyMs": 1091
+          "latencyMs": 1142
         }
       },
       {
@@ -181,7 +181,7 @@
         "health": {
           "status": "healthy",
           "httpStatus": 400,
-          "latencyMs": 1609
+          "latencyMs": 1987
         }
       },
       {
@@ -201,7 +201,7 @@
         "health": {
           "status": "healthy",
           "httpStatus": 401,
-          "latencyMs": 1427
+          "latencyMs": 1623
         }
       },
       {
@@ -221,7 +221,7 @@
         "health": {
           "status": "healthy",
           "httpStatus": 401,
-          "latencyMs": 1939
+          "latencyMs": 3574
         }
       },
       {
@@ -241,7 +241,7 @@
         "health": {
           "status": "healthy",
           "httpStatus": 401,
-          "latencyMs": 921
+          "latencyMs": 951
         }
       },
       {
@@ -261,7 +261,7 @@
         "health": {
           "status": "healthy",
           "httpStatus": 200,
-          "latencyMs": 3178
+          "latencyMs": 2132
         }
       },
       {
@@ -281,7 +281,7 @@
         "health": {
           "status": "healthy",
           "httpStatus": 400,
-          "latencyMs": 886
+          "latencyMs": 2094
         }
       },
       {
@@ -301,7 +301,7 @@
         "health": {
           "status": "healthy",
           "httpStatus": 200,
-          "latencyMs": 1651
+          "latencyMs": 2541
         }
       },
       {
@@ -321,7 +321,7 @@
         "health": {
           "status": "healthy",
           "httpStatus": 200,
-          "latencyMs": 1438
+          "latencyMs": 1312
         }
       },
       {
@@ -341,7 +341,7 @@
         "health": {
           "status": "healthy",
           "httpStatus": 401,
-          "latencyMs": 1733
+          "latencyMs": 1746
         }
       },
       {
@@ -361,7 +361,7 @@
         "health": {
           "status": "healthy",
           "httpStatus": 401,
-          "latencyMs": 1518
+          "latencyMs": 910
         }
       },
       {
@@ -381,7 +381,7 @@
         "health": {
           "status": "degraded",
           "httpStatus": 500,
-          "latencyMs": 1015
+          "latencyMs": 1274
         }
       },
       {
@@ -401,7 +401,7 @@
         "health": {
           "status": "healthy",
           "httpStatus": 401,
-          "latencyMs": 703
+          "latencyMs": 1744
         }
       },
       {
@@ -421,7 +421,7 @@
         "health": {
           "status": "healthy",
           "httpStatus": 200,
-          "latencyMs": 1014
+          "latencyMs": 1066
         }
       },
       {
@@ -441,7 +441,7 @@
         "health": {
           "status": "healthy",
           "httpStatus": 401,
-          "latencyMs": 1480
+          "latencyMs": 1622
         }
       },
       {
@@ -461,7 +461,7 @@
         "health": {
           "status": "healthy",
           "httpStatus": 401,
-          "latencyMs": 841
+          "latencyMs": 983
         }
       },
       {
@@ -481,7 +481,7 @@
         "health": {
           "status": "healthy",
           "httpStatus": 401,
-          "latencyMs": 4946
+          "latencyMs": 2595
         }
       },
       {
@@ -501,7 +501,7 @@
         "health": {
           "status": "healthy",
           "httpStatus": 401,
-          "latencyMs": 1294
+          "latencyMs": 626
         }
       }
     ]
@@ -638,6 +638,11 @@
       "id": "LES-012",
       "area": "dsh-compatibility",
       "summary": "In DSH 0.3.x, McpToolLoader registers mcp__<id>__load_tools globally (leaving only 1 root-registered tool regardless of upstream tool count) and registers loaded tools inside createScope(mcpClientCtx, agent), which shares the agent's own ToolLayer where ToolsService.restrict() only filters inherited layers. Always include publicToolName(id, 'load_tools') in Host knownToolNames() so restrict() hides load_tools and its prompt catalog on both Native and PTC roots, pair with fail-closed tools.guard() to block mid-session disabled tools already loaded into own scope, distinguish runtimeToolCount from gatewayToolCount (excluding shadowed upstream load_tools), and probe mcpClient.Config dynamically for 0.2.x eager fallback."
+    },
+    {
+      "id": "LES-013",
+      "area": "ci-and-release-infra",
+      "summary": "GitHub Actions macos-latest runner pools frequently saturate and forcibly cancel queued jobs after ~15 minutes before Step 1 starts (observed in Autonomy Sentinel #49594784524 and concurrent CI + Release runs on 35bee00). Because dsh-connector-hub ships platform-independent ESM/browser bundles and all automated E2E suites use keyring-register.mjs plus Playwright Chromium fallback, run CI DSH Matrix, OIDC Release Train, and Daily DSH next Regression Smoke on ubuntu-latest with playwright install --with-deps chromium, keeping macOS verification in the local pre-release test matrix."
     }
   ]
 }

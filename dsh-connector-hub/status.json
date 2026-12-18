@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-17T03:18:49.516Z",
+  "generatedAt": "2026-12-18T02:27:43.953Z",
   "plugin": {
     "name": "dsh-connector-hub",
     "version": "0.6.0",
@@ -84,22 +84,22 @@
     ]
   },
   "upstream": {
-    "probedAt": "2026-12-17T03:18:41.078Z",
+    "probedAt": "2026-12-18T02:27:32.596Z",
     "dshLatest": "0.3.0-rc.3",
-    "dshNext": "0.3.0-rc.3",
-    "mcpClientLatest": "2.5.0",
+    "dshNext": "0.3.0-rc.4",
+    "mcpClientLatest": "2.6.0",
     "alerts": []
   },
   "catalog": {
     "revision": "2026-11-26.2",
     "count": 20,
-    "probedAt": "2026-12-17T03:18:49.474Z",
+    "probedAt": "2026-12-18T02:27:43.907Z",
     "vantage": "cloud",
     "summary": {
       "total": 20,
-      "healthy": 18,
+      "healthy": 17,
       "degraded": 2,
-      "down": 0,
+      "down": 1,
       "watchlistTotal": 2,
       "watchlistReachable": 2
     },
@@ -121,7 +121,7 @@
         "health": {
           "status": "healthy",
           "httpStatus": 401,
-          "latencyMs": 1003
+          "latencyMs": 1040
         }
       },
       {
@@ -141,7 +141,7 @@
         "health": {
           "status": "healthy",
           "httpStatus": 401,
-          "latencyMs": 2297
+          "latencyMs": 2156
         }
       },
       {
@@ -161,7 +161,7 @@
         "health": {
           "status": "healthy",
           "httpStatus": 200,
-          "latencyMs": 897
+          "latencyMs": 1208
         }
       },
       {
@@ -181,7 +181,7 @@
         "health": {
           "status": "healthy",
           "httpStatus": 400,
-          "latencyMs": 2745
+          "latencyMs": 2918
         }
       },
       {
@@ -201,7 +201,7 @@
         "health": {
           "status": "healthy",
           "httpStatus": 401,
-          "latencyMs": 990
+          "latencyMs": 1112
         }
       },
       {
@@ -221,7 +221,7 @@
         "health": {
           "status": "healthy",
           "httpStatus": 401,
-          "latencyMs": 1774
+          "latencyMs": 7245
         }
       },
       {
@@ -241,7 +241,7 @@
         "health": {
           "status": "healthy",
           "httpStatus": 401,
-          "latencyMs": 749
+          "latencyMs": 345
         }
       },
       {
@@ -261,7 +261,7 @@
         "health": {
           "status": "healthy",
           "httpStatus": 200,
-          "latencyMs": 1203
+          "latencyMs": 8067
         }
       },
       {
@@ -281,7 +281,7 @@
         "health": {
           "status": "healthy",
           "httpStatus": 400,
-          "latencyMs": 981
+          "latencyMs": 1212
         }
       },
       {
@@ -301,7 +301,7 @@
         "health": {
           "status": "degraded",
           "httpStatus": 522,
-          "latencyMs": 5474
+          "latencyMs": 5373
         }
       },
       {
@@ -321,7 +321,7 @@
         "health": {
           "status": "healthy",
           "httpStatus": 200,
-          "latencyMs": 1353
+          "latencyMs": 1124
         }
       },
       {
@@ -341,7 +341,7 @@
         "health": {
           "status": "healthy",
           "httpStatus": 401,
-          "latencyMs": 1108
+          "latencyMs": 1110
         }
       },
       {
@@ -361,7 +361,7 @@
         "health": {
           "status": "healthy",
           "httpStatus": 401,
-          "latencyMs": 1894
+          "latencyMs": 1013
         }
       },
       {
@@ -381,7 +381,7 @@
         "health": {
           "status": "degraded",
           "httpStatus": 500,
-          "latencyMs": 1142
+          "latencyMs": 1388
         }
       },
       {
@@ -401,7 +401,7 @@
         "health": {
           "status": "healthy",
           "httpStatus": 401,
-          "latencyMs": 574
+          "latencyMs": 962
         }
       },
       {
@@ -421,7 +421,7 @@
         "health": {
           "status": "healthy",
           "httpStatus": 200,
-          "latencyMs": 1772
+          "latencyMs": 920
         }
       },
       {
@@ -441,7 +441,7 @@
         "health": {
           "status": "healthy",
           "httpStatus": 401,
-          "latencyMs": 1904
+          "latencyMs": 3026
         }
       },
       {
@@ -461,7 +461,7 @@
         "health": {
           "status": "healthy",
           "httpStatus": 401,
-          "latencyMs": 1401
+          "latencyMs": 1362
         }
       },
       {
@@ -479,9 +479,9 @@
         "authType": "oauth",
         "homepage": "https://www.canva.cn/help/mcp-usage-policy/",
         "health": {
-          "status": "healthy",
-          "httpStatus": 401,
-          "latencyMs": 1699
+          "status": "down",
+          "httpStatus": null,
+          "latencyMs": 2445
         }
       },
       {
@@ -501,7 +501,7 @@
         "health": {
           "status": "healthy",
           "httpStatus": 401,
-          "latencyMs": 174
+          "latencyMs": 650
         }
       }
     ]

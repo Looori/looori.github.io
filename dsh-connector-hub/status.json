@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-31T21:41:38.090Z",
+  "generatedAt": "2026-12-31T21:47:58.460Z",
   "plugin": {
     "name": "dsh-connector-hub",
     "version": "0.10.0",
     "enginesDsh": ">=0.2.1-rc.5 <0.5.0",
-    "latestRecordedVersion": "0.9.1",
-    "releaseCount": 12
+    "latestRecordedVersion": "0.10.0",
+    "releaseCount": 13
   },
   "autonomy": {
     "status": "active",
     "runtimeBase": "hybrid-b",
     "activeHorizon": "H2-gateway-guardrails",
-    "lastStableVersion": "0.9.1",
+    "lastStableVersion": "0.10.0",
     "lastDiscoveryAt": "2026-12-27T21:35:12.000Z",
     "consecutiveFailures": 0,
     "decisionCount": 15,

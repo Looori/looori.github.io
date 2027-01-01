@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-31T21:50:41.483Z",
+  "generatedAt": "2027-01-01T03:50:56.322Z",
   "plugin": {
     "name": "dsh-connector-hub",
     "version": "0.10.0",
@@ -88,7 +88,7 @@
     ]
   },
   "upstream": {
-    "probedAt": "2026-12-31T21:50:32.470Z",
+    "probedAt": "2027-01-01T03:50:45.020Z",
     "dshLatest": "0.4.0-rc.2",
     "dshNext": "0.4.0-rc.2",
     "mcpClientLatest": "2.6.0",
@@ -97,12 +97,12 @@
   "catalog": {
     "revision": "2026-11-26.2",
     "count": 20,
-    "probedAt": "2026-12-31T21:50:41.422Z",
+    "probedAt": "2027-01-01T03:50:56.259Z",
     "vantage": "cloud",
     "summary": {
       "total": 20,
-      "healthy": 19,
-      "degraded": 1,
+      "healthy": 18,
+      "degraded": 2,
       "down": 0,
       "watchlistTotal": 2,
       "watchlistReachable": 2
@@ -125,7 +125,7 @@
         "health": {
           "status": "healthy",
           "httpStatus": 401,
-          "latencyMs": 1848
+          "latencyMs": 1495
         }
       },
       {
@@ -145,7 +145,7 @@
         "health": {
           "status": "healthy",
           "httpStatus": 401,
-          "latencyMs": 3016
+          "latencyMs": 3924
         }
       },
       {
@@ -165,7 +165,7 @@
         "health": {
           "status": "healthy",
           "httpStatus": 200,
-          "latencyMs": 1297
+          "latencyMs": 1442
         }
       },
       {
@@ -185,7 +185,7 @@
         "health": {
           "status": "healthy",
           "httpStatus": 400,
-          "latencyMs": 3221
+          "latencyMs": 2787
         }
       },
       {
@@ -205,7 +205,7 @@
         "health": {
           "status": "healthy",
           "httpStatus": 401,
-          "latencyMs": 2003
+          "latencyMs": 2150
         }
       },
       {
@@ -225,7 +225,7 @@
         "health": {
           "status": "healthy",
           "httpStatus": 401,
-          "latencyMs": 2230
+          "latencyMs": 2440
         }
       },
       {
@@ -245,7 +245,7 @@
         "health": {
           "status": "healthy",
           "httpStatus": 401,
-          "latencyMs": 859
+          "latencyMs": 534
         }
       },
       {
@@ -265,7 +265,7 @@
         "health": {
           "status": "healthy",
           "httpStatus": 200,
-          "latencyMs": 1942
+          "latencyMs": 3447
         }
       },
       {
@@ -285,7 +285,7 @@
         "health": {
           "status": "healthy",
           "httpStatus": 401,
-          "latencyMs": 934
+          "latencyMs": 1304
         }
       },
       {
@@ -303,9 +303,9 @@
         "authType": "api-key",
         "homepage": "https://dast.133.cn/mcp/",
         "health": {
-          "status": "healthy",
-          "httpStatus": 200,
-          "latencyMs": 1322
+          "status": "degraded",
+          "httpStatus": 522,
+          "latencyMs": 5738
         }
       },
       {
@@ -325,7 +325,7 @@
         "health": {
           "status": "healthy",
           "httpStatus": 200,
-          "latencyMs": 1182
+          "latencyMs": 1268
         }
       },
       {
@@ -345,7 +345,7 @@
         "health": {
           "status": "healthy",
           "httpStatus": 401,
-          "latencyMs": 1543
+          "latencyMs": 1336
         }
       },
       {
@@ -365,7 +365,7 @@
         "health": {
           "status": "healthy",
           "httpStatus": 401,
-          "latencyMs": 989
+          "latencyMs": 2480
         }
       },
       {
@@ -385,7 +385,7 @@
         "health": {
           "status": "degraded",
           "httpStatus": 500,
-          "latencyMs": 1206
+          "latencyMs": 1151
         }
       },
       {
@@ -405,7 +405,7 @@
         "health": {
           "status": "healthy",
           "httpStatus": 401,
-          "latencyMs": 644
+          "latencyMs": 620
         }
       },
       {
@@ -425,7 +425,7 @@
         "health": {
           "status": "healthy",
           "httpStatus": 200,
-          "latencyMs": 1012
+          "latencyMs": 936
         }
       },
       {
@@ -445,7 +445,7 @@
         "health": {
           "status": "healthy",
           "httpStatus": 401,
-          "latencyMs": 1453
+          "latencyMs": 1431
         }
       },
       {
@@ -465,7 +465,7 @@
         "health": {
           "status": "healthy",
           "httpStatus": 401,
-          "latencyMs": 903
+          "latencyMs": 896
         }
       },
       {
@@ -485,7 +485,7 @@
         "health": {
           "status": "healthy",
           "httpStatus": 401,
-          "latencyMs": 3067
+          "latencyMs": 4073
         }
       },
       {
@@ -505,7 +505,7 @@
         "health": {
           "status": "healthy",
           "httpStatus": 401,
-          "latencyMs": 786
+          "latencyMs": 488
         }
       }
     ]
